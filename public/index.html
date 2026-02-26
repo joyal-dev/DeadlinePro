@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Deadline Reminder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Deadline Reminder System</h1>
+
+  <form id="taskForm">
+    <input type="text" id="name" placeholder="Name" required />
+    <input type="email" id="email" placeholder="Email" required />
+    <input type="text" id="taskTitle" placeholder="Task Title" required />
+    <input type="datetime-local" id="dueDate" required />
+    <input type="text" id="timezone" placeholder="Timezone (e.g. IST)" required />
+    <input type="text" id="leadTimes" placeholder="Lead Times (7,3,1)" required />
+    <button type="submit">Add Task</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
