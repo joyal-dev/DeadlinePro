@@ -1,22 +1,66 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Deadline Reminder</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeadlinePro | Smart Deadline Tracking</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Deadline Reminder System</h1>
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="logo.png" alt="DeadlinePro Logo" class="logo">
+            <span class="brand-name">DeadlinePro</span>
+        </div>
+    </header>
 
-  <form id="taskForm">
-    <input type="text" id="name" placeholder="Name" required />
-    <input type="email" id="email" placeholder="Email" required />
-    <input type="text" id="taskTitle" placeholder="Task Title" required />
-    <input type="datetime-local" id="dueDate" required />
-    <input type="text" id="timezone" placeholder="Timezone (e.g. IST)" required />
-    <input type="text" id="leadTimes" placeholder="Lead Times (7,3,1)" required />
-    <button type="submit">Add Task</button>
-  </form>
+    <main class="container">
+        <h2>Create New Task</h2>
+        <form id="taskForm">
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="John Doe" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="john@example.com" required>
+                </div>
+            </div>
 
-  <script src="script.js"></script>
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="taskTitle">Task Title</label>
+                    <input type="text" id="taskTitle" placeholder="Project Deadline" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="dueDate">Due Date & Time</label>
+                    <input type="datetime-local" id="dueDate" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="timezone">Timezone</label>
+                    <input type="text" id="timezone" placeholder="e.g., IST" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="leadTimes">Lead Times (Days)</label>
+                    <input type="text" id="leadTimes" placeholder="e.g., 7, 3, 1" required>
+                </div>
+            </div>
+
+            <button type="submit" id="submitBtn">
+                <span>Add Task</span>
+            </button>
+        </form>
+    </main>
+
+    <div id="notification-container"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>
